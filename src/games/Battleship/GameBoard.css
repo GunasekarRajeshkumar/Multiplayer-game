@@ -1,0 +1,79 @@
+.game-board {
+  display: inline-block;
+  border: 2px solid #3a3a3a;
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: #222222;
+}
+
+.game-board.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.board-header {
+  display: flex;
+  margin-bottom: 0.25rem;
+}
+
+.board-row {
+  display: flex;
+}
+
+.board-label {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #b0b0b0;
+}
+
+.board-cell {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #3a3a3a;
+  background: #2a2a2a;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  font-size: 1.2rem;
+}
+
+.board-cell:hover:not(.disabled) {
+  background: #3a3a3a;
+  border-color: #5C9EFF;
+  transform: scale(1.05);
+}
+
+.board-cell.hit {
+  background: #3a1a1a;
+  border-color: #ff4444;
+  color: #ff4444;
+}
+
+.board-cell.miss {
+  background: #2a2a2a;
+  border-color: #5a5a5a;
+  color: #808080;
+}
+
+.board-cell.ship-visible {
+  background: #1a3a2a;
+  border-color: #5C9EFF;
+  color: #5C9EFF;
+}
+
+@media (max-width: 768px) {
+  .board-cell,
+  .board-label {
+    width: 25px;
+    height: 25px;
+    font-size: 0.8rem;
+  }
+}
+

@@ -1,0 +1,74 @@
+.player-hand {
+  margin-bottom: 1.5rem;
+}
+
+.player-hand h3 {
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+.hand-cards {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hand-card {
+  width: 80px;
+  height: 112px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  transform: translateY(0);
+}
+
+.hand-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  z-index: 5;
+}
+
+.hand-card.red {
+  color: #d32f2f;
+}
+
+.hand-card.black {
+  color: #333;
+}
+
+.hand-card .card-rank {
+  font-size: 1.5rem;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.hand-card .card-suit {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .hand-card {
+    width: 60px;
+    height: 84px;
+  }
+
+  .hand-card .card-rank {
+    font-size: 1.2rem;
+  }
+
+  .hand-card .card-suit {
+    font-size: 1.5rem;
+  }
+}
+

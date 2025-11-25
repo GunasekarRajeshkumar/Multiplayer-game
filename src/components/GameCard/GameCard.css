@@ -1,0 +1,82 @@
+.game-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.game-card-content {
+  background: rgba(42, 42, 45, 0.6);
+  backdrop-filter: blur(10px);
+  border: 2px solid;
+  border-radius: 14px;
+  padding: 2rem;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.game-card-content:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.game-card-content:hover .game-card-overlay {
+  opacity: 0.1;
+}
+
+.game-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.game-card-content:hover .game-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.game-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.game-description {
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.game-meta {
+  margin-top: auto;
+  width: 100%;
+}
+
+.game-players {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(74, 144, 226, 0.2);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #4A90E2;
+}
+
+.game-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
